@@ -1,2 +1,3 @@
 teste de arquivo 01
 teste de arquivo 02
+teste de arquivo 02
